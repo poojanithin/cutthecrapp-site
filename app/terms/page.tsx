@@ -146,7 +146,7 @@ export default function TermsPage() {
 
       <Section title="15. Contact">
         <p>For questions about these Terms:</p>
-        <p className="mt-1">Email: <a href="mailto:legal@cutthecrapp.me" className="text-teal-600 underline">legal@cutthecrapp.me</a></p>
+        <p className="mt-1">Email: <a href="mailto:founder@cutthecrapp.me" className="text-teal-600 underline">founder@cutthecrapp.me</a></p>
         <p>Website: cutthecrapp.me</p>
       </Section>
     </main>

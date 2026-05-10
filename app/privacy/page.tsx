@@ -14,7 +14,7 @@ export default function PrivacyPage() {
       </p>
 
       <Section title="1. Data Controller">
-        <p>CutTheCrapp is the data controller for personal data processed through our platform. For questions about this policy or your data rights, contact us at <a href="mailto:privacy@cutthecrapp.me" className="text-teal-600 underline">privacy@cutthecrapp.me</a>.</p>
+        <p>CutTheCrapp is the data controller for personal data processed through our platform. For questions about this policy or your data rights, contact us at <a href="mailto:founder@cutthecrapp.me" className="text-teal-600 underline">founder@cutthecrapp.me</a>.</p>
       </Section>
 
       <Section title="2. Data We Collect">
@@ -104,7 +104,7 @@ export default function PrivacyPage() {
           <li><strong>Objection:</strong> Object to processing based on legitimate interest.</li>
           <li><strong>Withdraw consent:</strong> Withdraw consent for optional processing (e.g., voice recordings) at any time.</li>
         </ul>
-        <p className="mt-2">To exercise these rights, contact <a href="mailto:privacy@cutthecrapp.me" className="text-teal-600 underline">privacy@cutthecrapp.me</a>. We will respond within 30 days.</p>
+        <p className="mt-2">To exercise these rights, contact <a href="mailto:founder@cutthecrapp.me" className="text-teal-600 underline">founder@cutthecrapp.me</a>. We will respond within 30 days.</p>
       </Section>
 
       <Section title="9. International Data Transfers">
@@ -125,7 +125,7 @@ export default function PrivacyPage() {
 
       <Section title="13. Contact">
         <p>For privacy inquiries, data requests, or complaints:</p>
-        <p className="mt-1">Email: <a href="mailto:privacy@cutthecrapp.me" className="text-teal-600 underline">privacy@cutthecrapp.me</a></p>
+        <p className="mt-1">Email: <a href="mailto:founder@cutthecrapp.me" className="text-teal-600 underline">founder@cutthecrapp.me</a></p>
         <p>Website: cutthecrapp.me</p>
       </Section>
     </main>

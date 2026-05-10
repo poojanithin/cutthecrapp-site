@@ -363,7 +363,7 @@ export default function LandingPage() {
         <div style={{ display:"flex", gap:24 }}>
           <a href="/privacy" className="footer-link">Privacy</a>
           <a href="/terms" className="footer-link">Terms</a>
-          <a href="mailto:poojanambiarkp@gmail.com" className="footer-link">Contact</a>
+          <a href="/contact" className="footer-link">Contact</a>
         </div>
         <span style={{ fontSize:12, color:"var(--muted)" }}>2026 CutTheCrapp</span>
       </footer>
