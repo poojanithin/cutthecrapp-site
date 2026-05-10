@@ -69,8 +69,8 @@ export default function LandingPage() {
           Cut<span style={{ color:"var(--teal)" }}>The</span>Crapp
         </a>
         <div style={{ display:"flex", alignItems:"center", gap:20 }}>
-          <a href="/login" className="nav-link">Log in</a>
-          <a href="https://waitlister.me/p/cut-the-crap" target="_blank" rel="noopener noreferrer" className="btn btn-solid" style={{ fontSize:13, padding:"8px 20px" }}>Join waitlist</a>
+          <a href="https://app.cutthecrapp.me/auth" className="nav-link">Log in</a>
+          <a href="https://app.cutthecrapp.me/auth" className="btn btn-solid" style={{ fontSize:13, padding:"8px 20px" }}>Get started</a>
         </div>
       </nav>
 
@@ -97,7 +97,7 @@ export default function LandingPage() {
             </p>
 
             <div className={`fade-up d4 ${visible?"in":""}`} style={{ display:"flex", gap:12, flexWrap:"wrap" }}>
-              <a href="https://waitlister.me/p/cut-the-crap" target="_blank" rel="noopener noreferrer" className="btn btn-solid" style={{ fontSize:14, padding:"12px 26px" }}>Join waitlist</a>
+              <a href="https://app.cutthecrapp.me/auth" target="_blank" rel="noopener noreferrer" className="btn btn-solid" style={{ fontSize:14, padding:"12px 26px" }}>Get started</a>
               <a href="#how" className="btn btn-ghost" style={{ fontSize:14, padding:"12px 26px" }}>See how it works</a>
             </div>
 
@@ -342,8 +342,8 @@ export default function LandingPage() {
           <p style={{ fontSize:16, color:"#A8D5CF", marginBottom:32, lineHeight:1.7 }}>
             Post your first role in under 5 minutes.<br />No agency fees. No CV flood. No bias.
           </p>
-          <a href="https://waitlister.me/p/cut-the-crap" target="_blank" rel="noopener noreferrer" className="btn" style={{ fontSize:15, padding:"13px 32px", background:"#fff", color:"var(--teal-dark)", fontWeight:600, borderRadius:8 }}>
-            Join the waitlist
+          <a href="https://app.cutthecrapp.me/auth" target="_blank" rel="noopener noreferrer" className="btn" style={{ fontSize:15, padding:"13px 32px", background:"#fff", color:"var(--teal-dark)", fontWeight:600, borderRadius:8 }}>
+            Get started free
           </a>
           <p style={{ marginTop:14, fontSize:12, color:"rgba(168,213,207,0.6)" }}>Launching in Dubai. Free to start.</p>
         </div>
@@ -355,7 +355,8 @@ export default function LandingPage() {
           Cut<span style={{ color:"var(--teal)" }}>The</span>Crapp
         </span>
         <div style={{ display:"flex", gap:24 }}>
-          <a href="/privacy" className="footer-link">Privacy Policy</a>
+          <a href="/privacy" className="footer-link">Privacy</a>
+          <a href="/terms" className="footer-link">Terms</a>
           <a href="mailto:poojanambiarkp@gmail.com" className="footer-link">Contact</a>
         </div>
         <span style={{ fontSize:12, color:"var(--muted)" }}>2026 CutTheCrapp</span>
