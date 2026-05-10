@@ -265,7 +265,7 @@ export default function LandingPage() {
               <div style={{ marginTop:20, padding:"14px 18px", background:"var(--off)", borderRadius:10, border:"1px solid var(--border)" }}>
                 <p style={{ fontSize:13, color:"var(--mid)", lineHeight:1.6, margin:0 }}>
                   📱 The candidate app is a separate mobile app for iOS and Android — coming soon to the App Store and Play Store.
-                  <a href="https://app.cutthecrapp.me/auth" style={{ color:"var(--teal)", fontWeight:600, marginLeft:4 }}>Join the waitlist →</a>
+                  <a href="https://waitlister.me/p/cut-the-crap" target="_blank" rel="noopener noreferrer" style={{ color:"var(--teal)", fontWeight:600, marginLeft:4 }}>Join the waitlist →</a>
                 </p>
               </div>
             </div>
