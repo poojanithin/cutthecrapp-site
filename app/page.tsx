@@ -69,7 +69,7 @@ export default function LandingPage() {
           Cut<span style={{ color:"var(--teal)" }}>The</span>Crapp
         </a>
         <div style={{ display:"flex", alignItems:"center", gap:20 }}>
-          <a href="https://app.cutthecrapp.me/auth" className="nav-link">Log in</a>
+          <a href="https://app.cutthecrapp.me/auth?tab=login" className="nav-link">Log in</a>
           <a href="https://app.cutthecrapp.me/auth" className="btn btn-solid" style={{ fontSize:13, padding:"8px 20px" }}>Get started</a>
         </div>
       </nav>
