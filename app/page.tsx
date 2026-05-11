@@ -91,9 +91,9 @@ export default function LandingPage() {
             </h1>
 
             <p className={`fade-up d3 ${visible?"in":""}`} style={{ fontSize:16, lineHeight:1.8, color:"var(--mid)", marginBottom:32, maxWidth:420 }}>
-              CutTheCrapp helps hiring teams find stronger engineering matches faster using structured candidate signals, role fit, and mutual interest.
+              CutTheCrapp helps hiring teams find stronger engineering matches faster using AI-assisted candidate signals, role fit, and mutual interest.
               <br /><br />
-              Launch your first role in minutes. Review a ranked shortlist without the noise.
+              Launch your first role in minutes. Review an AI-assisted shortlist without the noise.
             </p>
 
             <div className={`fade-up d4 ${visible?"in":""}`} style={{ display:"flex", gap:12, flexWrap:"wrap" }}>
@@ -230,7 +230,7 @@ export default function LandingPage() {
               {[
                 { title:"Create a role", body:"Add the key requirements, must-have skills, and role context." },
                 { title:"Define what matters", body:"Prioritise the signals that are most important for the role." },
-                { title:"Review structured matches", body:"See candidates ranked by fit, readiness, and relevant responses." },
+                { title:"Review structured matches", body:"See candidates ranked by fit, readiness, and AI-assisted role-relevant signals." },
                 { title:"Move forward with confidence", body:"Shortlist the people worth speaking to and continue the conversation directly." },
               ].map((step,i) => (
                 <div key={i} style={{ display:"flex", gap:12, marginBottom:18, alignItems:"flex-start" }}>
@@ -314,7 +314,7 @@ export default function LandingPage() {
           <div className="trust-grid" style={{ display:"grid", gridTemplateColumns:"repeat(2,1fr)", gap:14 }}>
             {[
               { title:"Structured candidate review", body:"Hiring teams compare candidates using role-relevant information instead of relying only on CV formatting, profile photos, or personal background signals." },
-              { title:"Explainable ranking", body:"Candidate recommendations are based on defined role criteria and structured inputs, making the process easier to review and improve." },
+              { title:"Explainable ranking", body:"AI-supported recommendations are based on defined role criteria and structured inputs, making the process easier to review and improve." },
               { title:"Human-led decisions", body:"CutTheCrapp supports hiring decisions. It does not replace them. Hiring teams remain in control of who moves forward." },
               { title:"Designed with privacy in mind", body:"Candidate information is handled carefully, with only relevant details shown at the right stage of the process." },
             ].map((item,i) => (
@@ -336,7 +336,7 @@ export default function LandingPage() {
             Ready to hire without the noise?
           </h2>
           <p style={{ fontSize:16, color:"#A8D5CF", marginBottom:32, lineHeight:1.7 }}>
-            Post your first role and review a structured shortlist faster.
+            Post your first role and review an AI-assisted shortlist faster.
             <br /><br />
             No CV flood. No wasted screening calls. Better signal from the start.
           </p>
