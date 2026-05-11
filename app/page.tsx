@@ -87,13 +87,13 @@ export default function LandingPage() {
             </div>
 
             <h1 className={`fade-up d2 ${visible?"in":""}`} style={{ fontFamily:"'Bricolage Grotesque',sans-serif", fontWeight:700, fontSize:"clamp(36px,4.2vw,52px)", lineHeight:1.15, letterSpacing:"-1px", marginBottom:20, color:"var(--dark)" }}>
-              Neither side sees<br />the other until<br /><span style={{ color:"var(--teal)" }}>both say yes.</span>
+              Hiring engineers shouldn&apos;t start with a CV pile.
             </h1>
 
             <p className={`fade-up d3 ${visible?"in":""}`} style={{ fontSize:16, lineHeight:1.8, color:"var(--mid)", marginBottom:32, maxWidth:420 }}>
-              No CV. No job description. No name. No photo.
-              Just honest answers to honest questions.
-              When both sides match, contact is revealed.
+              CutTheCrapp helps hiring teams find stronger engineering matches faster using structured candidate signals, role fit, and mutual interest.
+              <br /><br />
+              Launch your first role in minutes. Review a ranked shortlist without the noise.
             </p>
 
             <div className={`fade-up d4 ${visible?"in":""}`} style={{ display:"flex", gap:12, flexWrap:"wrap" }}>
@@ -117,64 +117,52 @@ export default function LandingPage() {
 
               {/* Card header */}
               <div style={{ padding:"12px 16px", borderBottom:"1px solid var(--border)", display:"flex", justifyContent:"space-between", alignItems:"center" }}>
-                <span style={{ fontSize:10, fontWeight:600, letterSpacing:"1px", textTransform:"uppercase", color:"var(--muted)" }}>Candidate #4</span>
-                <span style={{ fontSize:10, color:"var(--muted)", background:"var(--off)", padding:"2px 8px", borderRadius:20 }}>5 remaining</span>
+                <span style={{ fontSize:10, fontWeight:600, letterSpacing:"1px", textTransform:"uppercase", color:"var(--muted)" }}>Candidate signal preview</span>
+                <span style={{ fontSize:10, color:"var(--muted)", background:"var(--off)", padding:"2px 8px", borderRadius:20 }}>Structured review</span>
               </div>
 
-              {/* Score */}
-              <div style={{ padding:"20px 16px 16px", textAlign:"center", borderBottom:"1px solid var(--border)" }}>
-                <div style={{ position:"relative", width:80, height:80, margin:"0 auto 10px" }}>
-                  <svg width="80" height="80" viewBox="0 0 80 80">
-                    <circle cx="40" cy="40" r="32" fill="none" stroke="var(--off)" strokeWidth="7"/>
-                    <circle cx="40" cy="40" r="32" fill="none" stroke="var(--teal)" strokeWidth="7" strokeDasharray="201" strokeDashoffset="40" strokeLinecap="round" transform="rotate(-90 40 40)"/>
-                  </svg>
-                  <div style={{ position:"absolute", inset:0, display:"flex", flexDirection:"column", alignItems:"center", justifyContent:"center" }}>
-                    <span style={{ fontFamily:"'Bricolage Grotesque',sans-serif", fontWeight:700, fontSize:18, color:"var(--teal)", lineHeight:1 }}>91%</span>
-                    <span style={{ fontSize:9, color:"var(--muted)", fontWeight:500 }}>match</span>
-                  </div>
-                </div>
-                {["Domain","Skills","Seniority"].map((l,i) => (
-                  <div key={i} style={{ display:"flex", alignItems:"center", gap:8, marginBottom:5 }}>
-                    <span style={{ fontSize:10, color:"var(--muted)", width:56, textAlign:"right", flexShrink:0 }}>{l}</span>
-                    <div style={{ flex:1, height:4, background:"var(--off)", borderRadius:4, overflow:"hidden" }}>
-                      <div style={{ height:"100%", background:"var(--teal)", borderRadius:4, width:[88,92,76][i]+"%"}} />
-                    </div>
+              {/* Candidate signal */}
+              <div style={{ padding:"20px 16px 16px", borderBottom:"1px solid var(--border)" }}>
+                <div style={{ fontFamily:"'Bricolage Grotesque',sans-serif", fontWeight:700, fontSize:22, color:"var(--dark)", marginBottom:8 }}>Backend Engineering</div>
+                {["Strong technical fit", "Available in Dubai", "Open to full-time roles"].map((item,i) => (
+                  <div key={i} style={{ display:"flex", gap:8, alignItems:"center", marginBottom:8 }}>
+                    <div style={{ width:6, height:6, borderRadius:"50%", background:"var(--teal)", flexShrink:0 }} />
+                    <span style={{ fontSize:13, color:"var(--mid)", lineHeight:1.4 }}>{item}</span>
                   </div>
                 ))}
               </div>
 
               {/* Skills */}
-              <div style={{ padding:"12px 16px", borderBottom:"1px solid var(--border)", display:"flex", gap:5, flexWrap:"wrap" }}>
-                {["Node.js","TypeScript","PostgreSQL","Redis"].map((s,i) => (
+              <div style={{ padding:"12px 16px", borderBottom:"1px solid var(--border)" }}>
+                <div style={{ fontSize:9, fontWeight:600, letterSpacing:"0.8px", textTransform:"uppercase", color:"var(--muted)", marginBottom:8 }}>Key strengths</div>
+                <div style={{ display:"flex", gap:5, flexWrap:"wrap" }}>
+                {["Node.js","TypeScript","PostgreSQL","Cloud systems"].map((s,i) => (
                   <span key={i} style={{ background:"var(--teal-light)", color:"var(--teal-dark)", fontSize:10, fontWeight:600, padding:"2px 8px", borderRadius:20 }}>{s}</span>
                 ))}
+                </div>
               </div>
 
-              {/* Voice snippet */}
+              {/* Structured response */}
               <div style={{ padding:"12px 16px", borderBottom:"1px solid var(--border)" }}>
-                <div style={{ fontSize:9, fontWeight:600, letterSpacing:"0.8px", textTransform:"uppercase", color:"var(--muted)", marginBottom:5 }}>Voice response</div>
-                <p style={{ fontSize:11, color:"var(--mid)", lineHeight:1.55, fontStyle:"italic" }}>
-                  "Um, I led the migration at my previous role... we reduced latency by about 40 percent over six months..."
-                </p>
+                <p style={{ fontSize:12, color:"var(--mid)", lineHeight:1.55, fontWeight:600 }}>Structured response available</p>
               </div>
 
               {/* Actions */}
               <div style={{ padding:"12px 16px", display:"flex", gap:7 }}>
-                <button style={{ flex:1, padding:"8px 0", borderRadius:7, border:"1px solid var(--border)", background:"#fff", fontSize:11, fontWeight:600, color:"var(--mid)", cursor:"pointer", fontFamily:"'Inter',sans-serif" }}>Pass</button>
-                <button style={{ flex:1, padding:"8px 0", borderRadius:7, border:"1px solid #FCD34D", background:"#fff", fontSize:11, fontWeight:600, color:"#92400E", cursor:"pointer", fontFamily:"'Inter',sans-serif" }}>Skip</button>
+                <button style={{ flex:1, padding:"8px 0", borderRadius:7, border:"1px solid var(--border)", background:"#fff", fontSize:11, fontWeight:600, color:"var(--mid)", cursor:"pointer", fontFamily:"'Inter',sans-serif" }}>Review</button>
                 <button style={{ flex:1, padding:"8px 0", borderRadius:7, border:"none", background:"var(--teal)", fontSize:11, fontWeight:600, color:"#fff", cursor:"pointer", fontFamily:"'Inter',sans-serif" }}>Shortlist</button>
               </div>
             </div>
 
-            {/* Match pip */}
+            {/* Signal pip */}
             <div className="float-b" style={{ position:"absolute", bottom:30, right:0, zIndex:3, background:"#fff", border:"1px solid var(--border)", borderRadius:14, padding:"16px 20px", boxShadow:"0 12px 40px rgba(10,26,24,0.12)", maxWidth:200, textAlign:"center" }}>
               <div style={{ width:36, height:36, borderRadius:"50%", background:"var(--teal-light)", display:"flex", alignItems:"center", justifyContent:"center", margin:"0 auto 10px" }}>
                 <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
                   <path d="M3 8.5l3.5 3.5 6.5-7" stroke="var(--teal)" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/>
                 </svg>
               </div>
-              <div style={{ fontFamily:"'Bricolage Grotesque',sans-serif", fontWeight:700, fontSize:14, color:"var(--dark)", marginBottom:3 }}>It's a match.</div>
-              <div style={{ fontSize:11, color:"var(--muted)", lineHeight:1.4 }}>Both sides said yes.</div>
+              <div style={{ fontFamily:"'Bricolage Grotesque',sans-serif", fontWeight:700, fontSize:14, color:"var(--dark)", marginBottom:3 }}>Shortlist ready</div>
+              <div style={{ fontSize:11, color:"var(--muted)", lineHeight:1.4 }}>Relevant signals surfaced.</div>
             </div>
           </div>
         </div>
@@ -185,12 +173,14 @@ export default function LandingPage() {
       {/* PROBLEM */}
       <section className="sec" style={{ background:"var(--dark)", padding:"88px 40px" }}>
         <div style={{ maxWidth:840, margin:"0 auto" }}>
-          <p style={{ fontSize:11, fontWeight:600, letterSpacing:"1.5px", textTransform:"uppercase", color:"var(--teal)", marginBottom:14 }}>The signal problem</p>
+          <p style={{ fontSize:11, fontWeight:600, letterSpacing:"1.5px", textTransform:"uppercase", color:"var(--teal)", marginBottom:14 }}>The hiring signal problem</p>
           <h2 style={{ fontFamily:"'Bricolage Grotesque',sans-serif", fontWeight:700, fontSize:"clamp(26px,3.5vw,38px)", letterSpacing:"-0.5px", color:"#fff", marginBottom:18, lineHeight:1.25 }}>
-            More applications. Less signal.
+            More applications. Less clarity.
           </h2>
           <p style={{ fontSize:15, color:"#A8D5CF", lineHeight:1.8, maxWidth:540, marginBottom:52 }}>
-            Application volume has never been higher. Completed hires have declined every year since 2022. 90% of companies missed their hiring goals in 2025. The funnel is full. The signal is gone.
+            Hiring teams are dealing with higher application volume, weaker screening signals, and longer time-to-hire. CVs alone are no longer enough to understand whether someone is genuinely suitable, interested, and ready to move forward.
+            <br /><br />
+            CutTheCrapp helps teams move from application volume to structured candidate signal.
           </p>
 
           <div className="stats-grid" style={{ display:"grid", gridTemplateColumns:"repeat(3,1fr)", gap:2, marginBottom:40 }}>
@@ -232,40 +222,40 @@ export default function LandingPage() {
         <div style={{ maxWidth:840, margin:"0 auto" }}>
           <p style={{ fontSize:11, fontWeight:600, letterSpacing:"1.5px", textTransform:"uppercase", color:"var(--teal)", marginBottom:14 }}>How it works</p>
           <h2 style={{ fontFamily:"'Bricolage Grotesque',sans-serif", fontWeight:700, fontSize:"clamp(26px,3.5vw,38px)", letterSpacing:"-0.5px", color:"var(--dark)", marginBottom:48, lineHeight:1.25 }}>
-            Two sides. Zero visibility. Until it matters.
+            A cleaner way to identify serious engineering candidates.
           </h2>
           <div className="how-grid" style={{ display:"grid", gridTemplateColumns:"1fr 1fr", gap:48 }}>
             <div>
-              <div style={{ fontSize:11, fontWeight:600, letterSpacing:"1px", textTransform:"uppercase", color:"var(--muted)", marginBottom:20, paddingBottom:10, borderBottom:"1px solid var(--border)" }}>Hirer</div>
+              <div style={{ fontSize:11, fontWeight:600, letterSpacing:"1px", textTransform:"uppercase", color:"var(--muted)", marginBottom:20, paddingBottom:10, borderBottom:"1px solid var(--border)" }}>For hiring teams</div>
               {[
-                "Post a role with your own MCQ and voice questions. Write what actually matters.",
-                "Set your matching weights. Tell the system what you care about most.",
-                "Review ranked candidates. No name. No photo. Skills, scores, voice transcript.",
-                "Swipe yes. If the candidate also said yes, contact is revealed.",
+                { title:"Create a role", body:"Add the key requirements, must-have skills, and role context." },
+                { title:"Define what matters", body:"Prioritise the signals that are most important for the role." },
+                { title:"Review structured matches", body:"See candidates ranked by fit, readiness, and relevant responses." },
+                { title:"Move forward with confidence", body:"Shortlist the people worth speaking to and continue the conversation directly." },
               ].map((step,i) => (
                 <div key={i} style={{ display:"flex", gap:12, marginBottom:18, alignItems:"flex-start" }}>
                   <div className="step-num-hirer">{i+1}</div>
-                  <p style={{ fontSize:14, color:"var(--mid)", lineHeight:1.65 }}>{step}</p>
+                  <p style={{ fontSize:14, color:"var(--mid)", lineHeight:1.65 }}><strong style={{ color:"var(--dark)" }}>{step.title}</strong><br />{step.body}</p>
                 </div>
               ))}
             </div>
             <div>
-              <div style={{ fontSize:11, fontWeight:600, letterSpacing:"1px", textTransform:"uppercase", color:"var(--muted)", marginBottom:20, paddingBottom:10, borderBottom:"1px solid var(--border)" }}>Candidate</div>
+              <div style={{ fontSize:11, fontWeight:600, letterSpacing:"1px", textTransform:"uppercase", color:"var(--muted)", marginBottom:20, paddingBottom:10, borderBottom:"1px solid var(--border)" }}>For candidates</div>
               {[
-                "Upload your CV. The platform extracts a structured profile. No photo shown to hirers.",
-                "Answer MCQ questions and record a voice response. No job description to game against.",
-                "Swipe on role cards showing match score, salary, and location. Nothing else.",
-                "If the hirer also said yes, contact is revealed. The platform steps back.",
+                { title:"Create a profile", body:"Upload your CV and complete a short structured application." },
+                { title:"Share real signals", body:"Answer role-relevant questions designed to show how you think." },
+                { title:"Review suitable opportunities", body:"See roles that match your skills, expectations, and preferences." },
+                { title:"Connect when there is mutual interest", body:"When both sides are aligned, the conversation can move forward." },
               ].map((step,i) => (
                 <div key={i} style={{ display:"flex", gap:12, marginBottom:18, alignItems:"flex-start" }}>
                   <div className="step-num-cand">{i+1}</div>
-                  <p style={{ fontSize:14, color:"var(--mid)", lineHeight:1.65 }}>{step}</p>
+                  <p style={{ fontSize:14, color:"var(--mid)", lineHeight:1.65 }}><strong style={{ color:"var(--dark)" }}>{step.title}</strong><br />{step.body}</p>
                 </div>
               ))}
               <div style={{ marginTop:20, padding:"14px 18px", background:"var(--off)", borderRadius:10, border:"1px solid var(--border)" }}>
                 <p style={{ fontSize:13, color:"var(--mid)", lineHeight:1.6, margin:0 }}>
-                  📱 The candidate app is a separate mobile app for iOS and Android — coming soon to the App Store and Play Store.
-                  <a href="https://waitlister.me/p/cut-the-crap" target="_blank" rel="noopener noreferrer" style={{ color:"var(--teal)", fontWeight:600, marginLeft:4 }}>Join the waitlist →</a>
+                  The candidate app is a separate mobile app for iOS and Android, coming soon to the App Store and Play Store.
+                  <a href="https://waitlister.me/p/cut-the-crap" target="_blank" rel="noopener noreferrer" style={{ color:"var(--teal)", fontWeight:600, marginLeft:4 }}>Join the waitlist</a>
                 </p>
               </div>
             </div>
@@ -287,22 +277,22 @@ export default function LandingPage() {
                   <path d="M4 11.5l5 5 9-10" stroke="var(--teal)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                 </svg>
               </div>
-              <h3 style={{ fontFamily:"'Bricolage Grotesque',sans-serif", fontWeight:700, fontSize:22, color:"var(--dark)", marginBottom:8 }}>It's a match.</h3>
-              <p style={{ fontSize:13, color:"var(--muted)", lineHeight:1.6, marginBottom:20 }}>Candidate #4 said yes too. Senior Backend Engineer.</p>
+              <h3 style={{ fontFamily:"'Bricolage Grotesque',sans-serif", fontWeight:700, fontSize:22, color:"var(--dark)", marginBottom:8 }}>Aligned signal</h3>
+              <p style={{ fontSize:13, color:"var(--muted)", lineHeight:1.6, marginBottom:20 }}>A strong engineering match is ready for review.</p>
               <div style={{ background:"var(--off)", borderRadius:10, padding:"12px 16px", fontSize:12, color:"var(--mid)", lineHeight:1.6 }}>
-                They appear in your matches panel.<br />Reach out when ready.
+                Relevant signals are organised in one place.<br />Move forward when ready.
               </div>
             </div>
           </div>
           <div>
             <p style={{ fontSize:11, fontWeight:600, letterSpacing:"1.5px", textTransform:"uppercase", color:"var(--teal)", marginBottom:14 }}>The match moment</p>
             <h2 style={{ fontFamily:"'Bricolage Grotesque',sans-serif", fontWeight:700, fontSize:"clamp(26px,3.5vw,38px)", letterSpacing:"-0.5px", color:"var(--dark)", marginBottom:18, lineHeight:1.25 }}>
-              When both say yes. That is when you meet.
+              Less chasing. More aligned conversations.
             </h2>
             <p style={{ fontSize:15, color:"var(--mid)", lineHeight:1.8, marginBottom:24 }}>
-              Identity is revealed only after both sides independently said yes. No chasing. No ghosting. No wasted calls. Just two people who already want to talk.
+              CutTheCrapp is designed to reduce cold outreach, irrelevant calls, and one-sided interest. Hiring teams and candidates move forward only when there is enough signal and interest on both sides.
             </p>
-            {["Candidate sees: company name, role, required skills", "Hirer sees: full name, skills, MCQ scores, voice transcript", "Both get a relay email. Platform steps back."].map((item,i) => (
+            {["Cleaner shortlists for hiring teams", "Clearer opportunities for candidates", "More focused conversations when there is mutual interest"].map((item,i) => (
               <div key={i} style={{ display:"flex", gap:10, alignItems:"flex-start", marginBottom:8 }}>
                 <div style={{ width:6, height:6, borderRadius:"50%", background:"var(--teal)", flexShrink:0, marginTop:8 }} />
                 <p style={{ fontSize:14, color:"var(--mid)", lineHeight:1.6 }}>{item}</p>
@@ -317,16 +307,16 @@ export default function LandingPage() {
       {/* TRUST */}
       <section className="sec" style={{ padding:"88px 40px", background:"#fff" }}>
         <div style={{ maxWidth:840, margin:"0 auto" }}>
-          <p style={{ fontSize:11, fontWeight:600, letterSpacing:"1.5px", textTransform:"uppercase", color:"var(--teal)", marginBottom:14 }}>Built without bias</p>
+          <p style={{ fontSize:11, fontWeight:600, letterSpacing:"1.5px", textTransform:"uppercase", color:"var(--teal)", marginBottom:14 }}>Fairer screening</p>
           <h2 style={{ fontFamily:"'Bricolage Grotesque',sans-serif", fontWeight:700, fontSize:"clamp(26px,3.5vw,38px)", letterSpacing:"-0.5px", color:"var(--dark)", marginBottom:40, lineHeight:1.25 }}>
-            No name. No photo. No accent. No age.
+            Built for fairer screening
           </h2>
           <div className="trust-grid" style={{ display:"grid", gridTemplateColumns:"repeat(2,1fr)", gap:14 }}>
             {[
-              { title:"Bias eliminated structurally", body:"Name, photo, age, nationality, gender are not in the schema. They cannot be added without a database migration. Not hidden. Not there." },
-              { title:"Every score is explainable", body:"Same candidate, same role, same score. Every time. Every input logged. Any decision can be fully explained to a candidate or regulator." },
-              { title:"Voice converted to text", body:"Candidates record a voice response. Hirers read the transcript. Audio is never exposed. Accent, gender, and fluency bias eliminated at the pipeline level." },
-              { title:"Human makes the final call", body:"The algorithm ranks. The hirer decides. Every match requires a human yes. No automated rejections. EU AI Act compliant by design." },
+              { title:"Structured candidate review", body:"Hiring teams compare candidates using role-relevant information instead of relying only on CV formatting, profile photos, or personal background signals." },
+              { title:"Explainable ranking", body:"Candidate recommendations are based on defined role criteria and structured inputs, making the process easier to review and improve." },
+              { title:"Human-led decisions", body:"CutTheCrapp supports hiring decisions. It does not replace them. Hiring teams remain in control of who moves forward." },
+              { title:"Designed with privacy in mind", body:"Candidate information is handled carefully, with only relevant details shown at the right stage of the process." },
             ].map((item,i) => (
               <div key={i} className="trust-card">
                 <h3 style={{ fontSize:14, fontWeight:600, color:"var(--dark)", marginBottom:7 }}>{item.title}</h3>
@@ -346,7 +336,9 @@ export default function LandingPage() {
             Ready to hire without the noise?
           </h2>
           <p style={{ fontSize:16, color:"#A8D5CF", marginBottom:32, lineHeight:1.7 }}>
-            Post your first role in under 5 minutes.<br />No agency fees. No CV flood. No bias.
+            Post your first role and review a structured shortlist faster.
+            <br /><br />
+            No CV flood. No wasted screening calls. Better signal from the start.
           </p>
           <a href="https://app.cutthecrapp.me/auth" target="_blank" rel="noopener noreferrer" className="btn" style={{ fontSize:15, padding:"13px 32px", background:"#fff", color:"var(--teal-dark)", fontWeight:600, borderRadius:8 }}>
             Get started free
