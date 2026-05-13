@@ -1,6 +1,10 @@
 "use client";
 import { useState, useEffect } from "react";
 
+const APP_BASE_URL = process.env.NEXT_PUBLIC_CTC_APP_URL ?? "https://app.cutthecrapp.me";
+const HIRER_AUTH_URL = `${APP_BASE_URL}/auth?type=hirer`;
+const CANDIDATE_AUTH_URL = `${APP_BASE_URL}/auth?type=candidate`;
+
 export default function LandingPage() {
   const [scrolled, setScrolled] = useState(false);
   const [visible, setVisible] = useState(false);
@@ -29,7 +33,7 @@ export default function LandingPage() {
         }
         html { scroll-behavior: smooth; }
         a { text-decoration: none; color: inherit; }
-        .fade-up { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
+        .fade-up { opacity: 1; transform: translateY(0); transition: opacity 0.6s ease, transform 0.6s ease; }
         .fade-up.in { opacity: 1; transform: translateY(0); }
         .d1{transition-delay:.05s} .d2{transition-delay:.15s} .d3{transition-delay:.25s} .d4{transition-delay:.35s} .d5{transition-delay:.45s}
         .btn { display:inline-block; font-family:'Inter',sans-serif; font-weight:600; border:none; cursor:pointer; transition:all 0.15s; border-radius:8px; }
@@ -38,6 +42,8 @@ export default function LandingPage() {
         .btn-solid:hover { background:var(--teal-dark); }
         .btn-ghost { background:transparent; color:var(--teal); border:1.5px solid var(--teal); }
         .btn-ghost:hover { background:var(--teal-light); }
+        .btn-muted { background:#fff; color:var(--dark); border:1.5px solid var(--border); }
+        .btn-muted:hover { border-color:var(--teal); color:var(--teal-dark); background:var(--off); }
         .nav-link { font-size:14px; font-weight:500; color:var(--mid); transition:color 0.15s; }
         .nav-link:hover { color:var(--teal); }
         .footer-link { font-size:13px; color:var(--muted); transition:color 0.15s; }
@@ -68,10 +74,6 @@ export default function LandingPage() {
         <a href="/" style={{ fontFamily:"'Bricolage Grotesque',sans-serif", fontWeight:700, fontSize:17, letterSpacing:"-0.3px" }}>
           Cut<span style={{ color:"var(--teal)" }}>The</span>Crapp
         </a>
-        <div style={{ display:"flex", alignItems:"center", gap:20 }}>
-          <a href="https://app.cutthecrapp.me/auth?tab=login" className="nav-link">Log in</a>
-          <a href="https://app.cutthecrapp.me/auth" className="btn btn-solid" style={{ fontSize:13, padding:"8px 20px" }}>Get started</a>
-        </div>
       </nav>
 
       {/* HERO */}
@@ -97,8 +99,8 @@ export default function LandingPage() {
             </p>
 
             <div className={`fade-up d4 ${visible?"in":""}`} style={{ display:"flex", gap:12, flexWrap:"wrap" }}>
-              <a href="https://app.cutthecrapp.me/auth" target="_blank" rel="noopener noreferrer" className="btn btn-solid" style={{ fontSize:14, padding:"12px 26px" }}>Get started</a>
-              <a href="#how" className="btn btn-ghost" style={{ fontSize:14, padding:"12px 26px" }}>See how it works</a>
+              <a href={HIRER_AUTH_URL} className="btn btn-solid" style={{ fontSize:14, padding:"12px 32px" }}>I&apos;m a hirer</a>
+              <a href={CANDIDATE_AUTH_URL} className="btn btn-muted" style={{ fontSize:14, padding:"12px 32px" }}>I&apos;m a candidate</a>
             </div>
 
             <p className={`fade-up d5 ${visible?"in":""}`} style={{ marginTop:14, fontSize:12, color:"var(--muted)" }}>
@@ -226,7 +228,7 @@ export default function LandingPage() {
           </h2>
           <div className="how-grid" style={{ display:"grid", gridTemplateColumns:"1fr 1fr", gap:48 }}>
             <div>
-              <div style={{ fontSize:11, fontWeight:600, letterSpacing:"1px", textTransform:"uppercase", color:"var(--muted)", marginBottom:20, paddingBottom:10, borderBottom:"1px solid var(--border)" }}>For hiring teams</div>
+              <div style={{ fontSize:11, fontWeight:600, letterSpacing:"1px", textTransform:"uppercase", color:"var(--muted)", marginBottom:20, paddingBottom:10, borderBottom:"1px solid var(--border)" }}>Hiring team flow</div>
               {[
                 { title:"Create a role", body:"Add the key requirements, must-have skills, and role context." },
                 { title:"Define what matters", body:"Prioritise the signals that are most important for the role." },
@@ -240,7 +242,7 @@ export default function LandingPage() {
               ))}
             </div>
             <div>
-              <div style={{ fontSize:11, fontWeight:600, letterSpacing:"1px", textTransform:"uppercase", color:"var(--muted)", marginBottom:20, paddingBottom:10, borderBottom:"1px solid var(--border)" }}>For candidates</div>
+              <div style={{ fontSize:11, fontWeight:600, letterSpacing:"1px", textTransform:"uppercase", color:"var(--muted)", marginBottom:20, paddingBottom:10, borderBottom:"1px solid var(--border)" }}>Candidate flow</div>
               {[
                 { title:"Create a profile", body:"Upload your CV and complete a short structured application." },
                 { title:"Share real signals", body:"Answer role-relevant questions designed to show how you think." },
@@ -254,8 +256,7 @@ export default function LandingPage() {
               ))}
               <div style={{ marginTop:20, padding:"14px 18px", background:"var(--off)", borderRadius:10, border:"1px solid var(--border)" }}>
                 <p style={{ fontSize:13, color:"var(--mid)", lineHeight:1.6, margin:0 }}>
-                  The candidate app is a separate mobile app for iOS and Android, coming soon to the App Store and Play Store.
-                  <a href="https://waitlister.me/p/cut-the-crap" target="_blank" rel="noopener noreferrer" style={{ color:"var(--teal)", fontWeight:600, marginLeft:4 }}>Join the waitlist</a>
+                  Candidates can create a web profile now while the mobile app is being prepared for iOS and Android.
                 </p>
               </div>
             </div>
@@ -336,13 +337,10 @@ export default function LandingPage() {
             Ready to hire without the noise?
           </h2>
           <p style={{ fontSize:16, color:"#A8D5CF", marginBottom:32, lineHeight:1.7 }}>
-            Post your first role and review an AI-assisted shortlist faster.
+            Choose the path that fits you and review stronger hiring signal faster.
             <br /><br />
             No CV flood. No wasted screening calls. Better signal from the start.
           </p>
-          <a href="https://app.cutthecrapp.me/auth" target="_blank" rel="noopener noreferrer" className="btn" style={{ fontSize:15, padding:"13px 32px", background:"#fff", color:"var(--teal-dark)", fontWeight:600, borderRadius:8 }}>
-            Get started free
-          </a>
           <p style={{ marginTop:14, fontSize:12, color:"rgba(168,213,207,0.6)" }}>Launching in Dubai. Free to start.</p>
         </div>
       </section>
